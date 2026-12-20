@@ -1,0 +1,26 @@
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px gray;
+    color: darkblue;
+}
+h2 {
+    text-decoration: underline;
+    font-style: italic;
+    color: crimson;
+}
+p {
+    font-family: Arial;
+    font-size: 18px;
+    color: #333333;
+}
+body {
+    background-color: lightyellow;
+}
+.bold {
+    font-weight: bold;
+    color: green;
+}
+.text {
+    letter-spacing: 2px;
+}

@@ -1,0 +1,54 @@
+/* Global CSS Variables */
+
+:root {
+    --main-color: darkblue;
+    --secondary-color: lightblue;
+    --text-color: white;
+    --background-color: lightyellow;
+    --card-padding: 20px;
+    --border-radius: 10px;
+}
+
+/* Body */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: var(--background-color);
+}
+
+/* Header */
+
+header {
+    background-color: var(--main-color);
+    color: var(--text-color);
+    padding: var(--card-padding);
+    text-align: center;
+}
+
+/* Container */
+
+.container {
+    padding: var(--card-padding);
+    text-align: center;
+}
+
+/* Cards */
+
+.card {
+    background-color: var(--secondary-color);
+    padding: var(--card-padding);
+    margin: 20px;
+    border-radius: var(--border-radius);
+}
+
+/* Buttons */
+
+button {
+    background-color: var(--main-color);
+    color: var(--text-color);
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+}

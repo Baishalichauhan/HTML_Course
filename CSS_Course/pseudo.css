@@ -1,0 +1,91 @@
+
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+/* 1. Hover */
+
+.btn:hover {
+    background-color: lightgreen;
+    color: black;
+}
+
+/* 2. Active */
+
+.btn:active {
+    background-color: orange;
+}
+
+/* 3. Link */
+
+a:link {
+    color: blue;
+}
+
+/* 4. Visited */
+
+a:visited {
+    color: purple;
+}
+
+/* 5. First Child */
+
+li:first-child {
+    color: red;
+}
+
+/* 6. Last Child */
+
+li:last-child {
+    color: green;
+}
+
+/* 7. Nth Child */
+
+li:nth-child(3) {
+    color: blue;
+}
+
+/* 8. Focus */
+
+input:focus {
+    border: 3px solid blue;
+    outline: none;
+}
+
+/* 9. Checked */
+
+input:checked {
+    accent-color: green;
+}
+
+/* 10. Disabled */
+
+input:disabled {
+    background-color: lightgray;
+}
+
+/* 11. Enabled */
+
+input:enabled {
+    border: 2px solid green;
+}
+
+/* 12. Required */
+
+input:required {
+    background-color: lightpink;
+}
+
+/* 13. Not */
+
+p:not(.special) {
+    color: red;
+}

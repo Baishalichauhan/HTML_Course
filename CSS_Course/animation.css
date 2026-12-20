@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+.color, .moving, .rotate,
+.bounce, .infinite, .pause {
+    width: 120px;
+    height: 70px;
+    background-color: royalblue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+/* 1. Color Changing */
+.color {
+    animation-name: changeColor;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes changeColor {
+    from {
+        background-color: red;
+    }
+
+    to {
+        background-color: blue;
+    }
+}
+
+/* 2. Moving Animation */
+.moving {
+    animation: move 3s infinite alternate;
+}
+
+@keyframes move {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
+
+/* 3. Rotating Animation */
+.rotate {
+    animation: rotateBox 3s infinite;
+}
+
+@keyframes rotateBox {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* 4. Bouncing Animation */
+.bounce {
+    animation: bounceBox 1s infinite alternate;
+}
+
+@keyframes bounceBox {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-50px);
+    }
+}
+
+/* 5. Infinite Animation */
+.infinite {
+    animation: changeSize 2s infinite alternate;
+}
+
+@keyframes changeSize {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.5);
+    }
+}
+
+/* 6. Pause Animation */
+.pause {
+    animation: move 3s infinite alternate;
+}
+
+.pause:hover {
+    animation-play-state: paused;
+}

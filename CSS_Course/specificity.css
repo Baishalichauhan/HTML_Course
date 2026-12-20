@@ -1,0 +1,26 @@
+/* Element Selector */
+h1 {
+    color: red;
+}
+
+/* Class Selector */
+.title {
+    color: blue;
+}
+
+/* ID Selector */
+#heading {
+    color: green;
+}
+
+/* Parent Element */
+.parent {
+    color: purple;
+    font-family: Arial;
+    text-align: center;
+}
+
+/* Child Element */
+.parent p {
+    font-size: 20px;
+}

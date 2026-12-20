@@ -1,0 +1,54 @@
+html {
+    font-size: 16px;
+}
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+}
+
+.px {
+    width: 200px;
+    height: 80px;
+    background-color: lightblue;
+    font-size: 20px;
+}
+.parent {
+    width: 400px;
+    background-color: lightgray;
+}
+
+.percent {
+    width: 50%;
+    background-color: lightgreen;
+    height: 60px;
+}
+.em {
+    font-size: 2em;
+    background-color: lightpink;
+}
+.rem {
+    font-size: 2rem;
+    background-color: lightblue;
+}
+.vw {
+    width: 50vw;
+    background-color: orange;
+}
+.vh {
+    height: 30vh;
+    background-color: violet;
+}
+.vmin {
+    width: 20vmin;
+    height: 50px;
+    background-color: lightgreen;
+}
+.vmax {
+    width: 20vmax;
+    height: 50px;
+    background-color: lightblue;
+}
+.ch {
+    width: 20ch;
+    background-color: lightpink;
+}

@@ -1,0 +1,24 @@
+h1 {
+    border: 2px solid red;
+}
+
+.solid {
+    border: 3px solid blue;
+}
+
+.dashed {
+    border: 3px dashed green;
+}
+
+.dotted {
+    border: 3px dotted red;
+}
+
+.double {
+    border: 5px double purple;
+}
+
+.rounded {
+    border: 3px solid orange;
+    border-radius: 15px;
+}

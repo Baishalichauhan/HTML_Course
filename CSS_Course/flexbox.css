@@ -1,0 +1,44 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+}
+h1 {
+    text-align: center;
+    color: blue;
+}
+h2 {
+    color: darkgreen;
+}
+/* Flex Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:  flex-start;
+    flex-wrap: nowrap;
+    gap: 40px;
+    background-color: lightgray;
+    padding: 20px;
+    min-height: 300px;
+}
+.box {
+    background-color: lightblue;
+    border: 2px solid black;
+    padding: 30px;
+    text-align: center;
+}
+.box1 {
+    order: 0;
+}
+.box2 {
+    order: 1
+}
+.box3 {
+   flex-grow: 2;
+}
+.box4 {
+    flex-shrink: 1;
+}
+.box5 {
+    flex-basis: 250px;
+}

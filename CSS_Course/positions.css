@@ -1,0 +1,74 @@
+body {
+    background-color: lightgreen;
+    font-family: Arial;
+    padding: 20px;
+    min-height: 150px;
+}
+h1 {
+    text-align: center;
+    color:blue;
+}
+
+/* 1.Static Position */
+
+.static {
+    position: static;
+    background-color: lightblue;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+/* 2.Relative Position */
+
+.relative {
+    position: relative;
+    top: 20px;
+    left: 30px;
+    background-color: lightgreen;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+/* 3. Absolute Position */
+
+.parent {
+    position: relative;
+    background-color: lightpink;
+    height: 150px;
+    width: 400px;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+}
+
+.absolute {
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    background-color: orange;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+/* 4. Fixed Position */
+
+.fixed {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background-color: yellow;
+    padding: 15px;
+    border: 2px solid black;
+}
+
+/* 5. Sticky Position */
+
+.sticky {
+    position: sticky;
+    top: 0;
+    background-color: violet;
+    padding: 20px;
+    border: 2px solid black;
+}

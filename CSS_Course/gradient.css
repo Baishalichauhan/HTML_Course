@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Common styling for all boxes */
+.linear, .multi, .angle, .radial, .conic, .repeat {
+    width: 300px;
+    height: 100px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* 1. Linear Gradient */
+.linear {
+    background: linear-gradient(to right, red, yellow);
+}
+
+/* 2. Three Color Gradient */
+.multi {
+    background: linear-gradient(to right, red, yellow, blue);
+}
+
+/* 3. Angle Gradient */
+.angle {
+    background: linear-gradient(45deg, orange, purple);
+}
+
+/* 4. Radial Gradient */
+.radial {
+    background: radial-gradient(circle, yellow, red);
+}
+
+/* 5. Conic Gradient */
+.conic {
+    background: conic-gradient(red, yellow, green, blue, red);
+}
+
+/* 6. Repeating Gradient */
+.repeat {
+    background: repeating-linear-gradient(
+        45deg,
+        blue 0px,
+        blue 20px,
+        yellow 20px,
+        yellow 40px
+    );
+}
+body {
+    background-color: lightblue;
+}

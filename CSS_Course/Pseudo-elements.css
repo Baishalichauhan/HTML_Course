@@ -1,0 +1,43 @@
+body {
+    background-color: lightblue;
+}
+/* 1. Before and After */
+.message::before {
+    content: "Hello! ";
+    color: red;
+}
+
+.message::after {
+    content: " Welcome!";
+    color: green;
+}
+
+/* 2. First Letter */
+.letter::first-letter {
+    font-size: 40px;
+    color: blue;
+}
+
+/* 3. First Line */
+.line::first-line {
+    color: purple;
+    font-weight: bold;
+}
+
+/* 4. Selection */
+::selection {
+    background-color: yellow;
+    color: red;
+}
+
+/* 5. Placeholder */
+input::placeholder {
+    color: blue;
+    font-style: italic;
+}
+
+/* 6. Marker */
+li::marker {
+    color: red;
+    font-size: 25px;
+}

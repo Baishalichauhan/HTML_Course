@@ -1,0 +1,22 @@
+body {
+    background-color: lightyellow;
+}
+.block {
+    display: block;
+    background-color: lightgreen;
+    margin: 10px;
+}
+.inline {
+    display: inline;
+    background-color: lightblue;
+}
+.box{
+    display: inline-block;
+    background-color: lightpink;
+    width: 120px;
+    height: 80px;
+    margin: 10px;
+}
+.hide {
+    display: none;
+}

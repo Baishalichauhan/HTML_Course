@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.box, .blur, .spread, .inset {
+    width: 200px;
+    padding: 20px;
+    background-color: lightblue;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Normal Shadow */
+.box {
+    box-shadow: 5px 5px 5px gray;
+}
+
+/* Blur Shadow */
+.blur {
+    box-shadow: 5px 5px 20px gray;
+}
+
+/* Spread Shadow */
+.spread {
+    box-shadow: 5px 5px 10px 5px orange;
+}
+
+/* Inner Shadow */
+.inset {
+    box-shadow: inset 5px 5px 10px gray;
+}
+
+/* Text Shadow */
+.text {
+    font-size: 35px;
+    color: blue;
+    text-shadow: 3px 3px 5px gray;
+}
+
+/* Button Shadow */
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px gray;
+    cursor: pointer;
+}

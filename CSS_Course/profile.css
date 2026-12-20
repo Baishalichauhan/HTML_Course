@@ -1,0 +1,17 @@
+
+body {
+    background-color: lightblue;
+}
+h1 {
+    border: 3px solid red;
+}
+.first {
+    border: 3px dashed blue;
+}
+.second {
+    border: 3px dotted green;
+}
+.third {
+    border: 3px solid purple;
+    border-radius: 15px;
+}
